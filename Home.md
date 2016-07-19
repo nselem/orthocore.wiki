@@ -1,4 +1,6 @@
 Welcome to the orthocore wiki!
+Main scripts  
+` perl CoreCluster.pl -rast_ids Cmm_Jul2016RAST.Ids -v -set_name todos`  
 
 ####Testing scripts:  
 Without a blast file:  
