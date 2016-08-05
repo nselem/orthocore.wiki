@@ -1,5 +1,7 @@
 # Welcome to the orthocore wiki! 
-Given a sets of genomes, Orthocore is a perl pipeline that allows you to obtain the core genome.   
+Given a sets of genomes, Orthocore is a perl pipeline that allows you to obtain the core genome and use it to construct a phylogenomic tree. Phylogenomic trees may provide better resolution than single locus trees.   
+  
+##Orthocore perform the following tasks:  
 1. Obtain best hits for each gene (blast)    
 2. Obtains a list of best bidirectional hits   
 3. Align  (Muscle)  
