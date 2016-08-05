@@ -13,6 +13,5 @@ With a blastfile:
 If you wish to perform the blast file on another computer you must to rename properly the sequences adding the Job id after the fasta header 
 1. Rename sequences  
 2. Create a concatenates DB   
-This can be done using the script header or using the one liner:  
-`ls *.faa | while read file do perl -p -i- e if line matches ">" append \| $file done`
-Working on the one liner!!
+This can be done using the one liner:  
+`ls *.faa | while read line ;  do perl -p -i -e "s/(.*)/\$1\|${line%.faa}/ if />/" $line;  done `
