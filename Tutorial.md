@@ -9,11 +9,12 @@ Without a blast file:
 With a blastfile:  
 `2_OrthoGroups.pl -e_core 0.001 -list 373161,373159 -num 38 -rast_ids Cmm_Jul2016RAST.Ids -outname todos -name todos -blast Lore.blast`
 <table>
-<td>
-<tr>my_blast</tr>
-<tr>ro2 </tr>
-</td>
-<tr>rast_ids </tr>
+<tr>
+<td>my_blast</td>
+<td>ro2 </td>
+</tr>
+<tr>
+<td>rast_ids </td>
 <tr>ro2 </tr><td>
 </td>
 <td>
