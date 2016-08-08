@@ -15,11 +15,12 @@ With a blastfile:
 </tr>
 <tr>
 <td>rast_ids </td>
-<tr>ro2 </tr><td>
-</td>
-<td>
-<tr>set_namet</tr>
-<tr>ro2 </tr></td>
+<td>ro2 </td>
+</tr>
+<tr>
+<td>set_name</td>
+<td>ro2 </td>
+</tr>
 </table>
 # Blast file
 If you wish to perform the blast file on another computer you must to rename properly the sequences adding the Job id after the fasta header 
