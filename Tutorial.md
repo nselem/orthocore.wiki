@@ -1,5 +1,11 @@
 
 Main scripts  
+If there is no core this script will scan where the core stop existing, we have two algorithms:  
+growing  Grow the genome set until there is no core (depends on the order you set the genomes.  
+removing  Removes genoems one by one looking for a non empty core.  
+`scan.pl -rast_ids Cmm_Ago.csv -my_blast LoreAgosto.BLAST -set_name scaneando -mode g`  
+
+
 `CoreCluster.pl -rast_ids Cmm_Jul2016RAST.Ids -v -set_name todos`  
 `CoreCluster.pl -rast_ids Cmm_Jul2016RAST.Ids -v -set_name todos -my_blast Coretodos.blast `  
 ####Testing scripts:  
