@@ -1,5 +1,5 @@
 
-Main scripts  
+# Main scripts  
 If there is no core this script will scan where the core stop existing, we have two algorithms:  
 growing  Grow the genome set until there is no core (depends on the order you set the genomes.  
 removing  Removes genoems one by one looking for a non empty core.  
