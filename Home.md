@@ -3,7 +3,7 @@
 Given a set of bacterial genomes, **orthocore** is a perl pipeline that allows you to obtain the core genome set and use it to construct a phylogenomic tree. Phylogenomic trees may provide better resolution than single locus trees.   
   
 ##Orthocore perform the following tasks:  
-1. Obtain best hits for each gene (blast)    
+1. Obtain best hits for each gene ([blastp](http://blast.ncbi.nlm.nih.gov/Blast.cgi))    
 2. Obtains a list of best bidirectional hits   
 3. Align  (Muscle)  
 4. Shave  (Gblocks)  
