@@ -5,7 +5,7 @@ Given a set of bacterial genomes, **orthocore** is a perl pipeline that allows y
 ##Orthocore perform the following tasks:  
 1. Obtain best hits for each gene ([blastp](http://blast.ncbi.nlm.nih.gov/Blast.cgi))    
 2. Obtains a list of best bidirectional hits   
-3. Align  (Muscle)  
+3. Align  ([MUSCLE](http://www.drive5.com/muscle/))  
 4. Shave  (Gblocks)  
 5. Concatenates  
 6. Gives you a quicktree  and a matrix  
