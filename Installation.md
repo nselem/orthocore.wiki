@@ -31,17 +31,16 @@ Test your docker engine with the command:
 
 ### 2 Run ORTHOCORE
 #### 2.1 Set your database  
-Create an empty directory that contains your [[Input Files]]: RAST-genome data base, Rast_Ids file and file.query  
+Create an empty directory that contains your [[Input Files]]: RAST-genome data base and Rast_Ids file 
 `$ mkdir mydir`  
 place inside my dir your files:  
 ![mydir.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/mydir3.png)  
 GENOMES    (dir)  
 RAST_IDs   (tab separated file)  
-file.query (aminoacid fasta file) Save as many queries as you wish to process.  
 
-### 2.2 Run your docker nselem/evodivmet image  
+### 2.2 Run your docker nselem/orthocore image  
 
-`$ docker run -i -t -v /mypath/mydir:/usr/src/CORE  orthocore /bin/bash`
+`$ docker run -i -t -v /mypath/mydir:/usr/src/CORE orthocore /bin/bash`
 
 **/mypath/mydir/** is your local directory were you store your inputs, can have any name you choose.  
 Use absolute paths, if you don’t know the path to your dir, place yourself on your directory and type on the terminal  
@@ -51,13 +50,11 @@ Use absolute paths, if you don’t know the path to your dir, place yourself on 
 
 ### 2.3 Run ORTHOCORE inside your docker  
 
-`$ orthocore.pl -q yourquery.query -rast_ids yourRAST.Ids `
+`$ orthocore.pl -rast_ids yourRAST.Ids `
 once you finished all your queries exit the container  
 `$ exit`  
 ### 2.4 Read your results ! 
 Outputs will be on the new folder /mypath/mydir/query   
-- query.svg  SVG file with clusters similar to you query sorted phylogenetically  
-- query_Report   Functional cluster genomic core report.
 - *.tre Phylogenetic tree of the genomic cluster core.
 
 ![Results.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/yourquery2.png)  
