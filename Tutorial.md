@@ -7,6 +7,8 @@ removing  Removes genoems one by one looking for a non empty core.
 
 
 `CoreCluster.pl -rast_ids Cmm_Jul2016RAST.Ids -v -set_name todos`  
+Not yet wihtout a blast  
+
 `CoreCluster.pl -rast_ids Cmm_Jul2016RAST.Ids -v -set_name todos -my_blast Coretodos.blast `  
 ####Testing scripts:  
 Without a blast file:  
