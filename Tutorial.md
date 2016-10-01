@@ -38,4 +38,8 @@ If you wish to perform the blast file on another computer you must to rename pro
 ### 2. Create a concatenates DB    
 cat *.faa > Concatenados.faa
 
+`makeblastdb -in Concatenados.faa -dbtype prot -out Concatenados.db`  
+`blastp -db Concatenados.db -query Concatenados.faa -outfmt 6 -evalue .001 -num_threads 4 -out Concatenados`  
+
+
 blastp Concatenados Concatenados
