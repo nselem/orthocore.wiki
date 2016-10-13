@@ -19,15 +19,15 @@ With a blastfile:
 <table>
 <tr>
 <td>my_blast</td>
-<td>ro2 </td>
+<td> All vs aLL blast (see below blast section)</td>
 </tr>
 <tr>
 <td>rast_ids </td>
-<td>ro2 </td>
+<td>Cvs file with Job Id, Genome Id and Organism Name from RAST </td>
 </tr>
 <tr>
 <td>set_name</td>
-<td>ro2 </td>
+<td>output folder name </td>
 </tr>
 </table>
 # Blast file
