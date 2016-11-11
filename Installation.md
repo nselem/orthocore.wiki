@@ -40,7 +40,7 @@ RAST_IDs   (tab separated file)
 
 ### 2.2 Run your docker nselem/orthocore image  
 
-`$ docker run -i -t -v /mypath/mydir:/usr/src/CORE orthocore /bin/bash`
+`$ docker run -i -t -v /mypath/mydir:/usr/src/CORE nselem/orthocores /bin/bash`
 
 **/mypath/mydir/** is your local directory were you store your inputs, can have any name you choose.  
 Use absolute paths, if you don’t know the path to your dir, place yourself on your directory and type on the terminal  
