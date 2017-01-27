@@ -1,3 +1,8 @@
+# Run orthocores
+If you have BLAST file run orthocores images  
+`docker run -i -t -v /mypath/mydir:/usr/src/CORE nselem/orthocores /bin/bash`  
+else see bottom page  
+
 
 # Main scripts  
 If there is no core this script will scan where the core stop existing, we have two algorithms:  
