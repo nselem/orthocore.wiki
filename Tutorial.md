@@ -35,6 +35,7 @@ With a blastfile:
 <td>output folder name </td>
 </tr>
 </table>
+
 # Blast file
 If you wish to perform the blast file on another computer you must to rename properly the sequences adding the Job id after the fasta header 
  
