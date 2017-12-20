@@ -1,3 +1,24 @@
+
+# The Blast file
+This blast file will be needed for orthocores. Please follow this instructions.
+
+### 0. Create a folder with a copy of all you RAST files (<RAST_Id>.faa)  
+`mkdir RAST`  
+`cp *faa RAST/.`  
+`cd RAST`  
+   
+### 1. Rename sequences adding the Job id after the fasta header    
+`ls *.faa | while read line ;  do perl -p -i -e "s/(.*)/\$1\|${line%.faa}/ if />/" $line;  done `  
+  
+### 2. Create a concatenates DB    
+cat *.faa > Concatenados.faa
+
+`makeblastdb -in Concatenados.faa -dbtype prot -out Concatenados.db`  
+`blastp -db Concatenados.db -query Concatenados.faa -outfmt 6 -evalue .001 -num_threads 4 -out Concatenados`  
+
+blastp Concatenados Concatenados
+
+
 # Run orthocores
 If you have BLAST file run orthocores images  
 `docker run -i -t -v /mypath/mydir:/usr/src/CORE nselem/orthocores /bin/bash`  
@@ -35,18 +56,3 @@ With a blastfile:
 <td>output folder name </td>
 </tr>
 </table>
-
-# Blast file
-If you wish to perform the blast file on another computer you must to rename properly the sequences adding the Job id after the fasta header 
- 
-### 1. Rename sequences    
-`ls *.faa | while read line ;  do perl -p -i -e "s/(.*)/\$1\|${line%.faa}/ if />/" $line;  done `  
-  
-### 2. Create a concatenates DB    
-cat *.faa > Concatenados.faa
-
-`makeblastdb -in Concatenados.faa -dbtype prot -out Concatenados.db`  
-`blastp -db Concatenados.db -query Concatenados.faa -outfmt 6 -evalue .001 -num_threads 4 -out Concatenados`  
-
-
-blastp Concatenados Concatenados
