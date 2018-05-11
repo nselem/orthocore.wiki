@@ -1,4 +1,4 @@
-`docker run -i -t -v /home/nelly/docker-core:/usr/src/CORE nselem/orthocores /bin/bash`
+`docker run -i -t -v $(pwd):/usr/src/CORE nselem/orthocores /bin/bash`
 
 ## orthoCORE Installation guide
 
