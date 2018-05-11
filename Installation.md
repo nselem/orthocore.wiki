@@ -23,10 +23,10 @@ You may need to restart your computer and not just log out from your session in 
 Test your docker engine with the command:  
 `$ docker run hello-world`  
 
-###1 Download ORTHOCORE images from DockerHub
+### 1 Download ORTHOCORE images from DockerHub
 `$ docker pull nselem/orthocore:latest  `  
 
-#####Important  
+##### Important  
 `docker pull ` may be slow depending on your internet connection, because nselem/evodivmet docker-image is being downloaded, its only this time won’t happen again.
 
 ### 2 Run ORTHOCORE
@@ -40,7 +40,7 @@ RAST_IDs   (tab separated file)
 
 ### 2.2 Run your docker nselem/orthocore image  
 
-`$ docker run -i -t -v /mypath/mydir:/usr/src/CORE nselem/orthocores /bin/bash`
+`$ docker run -i -t -v $(pwd):/usr/src/CORE nselem/orthocores /bin/bash`
 
 **/mypath/mydir/** is your local directory were you store your inputs, can have any name you choose.  
 Use absolute paths, if you don’t know the path to your dir, place yourself on your directory and type on the terminal  
