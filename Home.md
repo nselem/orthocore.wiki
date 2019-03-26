@@ -1,5 +1,5 @@
 # Welcome to the orthocore wiki! 
-![imagen](http://148.247.230.39/newevomining/new/evomining_web/ORTHOCORE/core.png)  
+![imagen](IMAGES/core.png)  
 Given a set of bacterial genomes, **orthocore** is a perl pipeline that allows you to obtain the core genome set and use it to construct a phylogenomic tree. Phylogenomic trees may provide better resolution than single locus trees.   
   
 ## Orthocore perform the following tasks:  
