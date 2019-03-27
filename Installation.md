@@ -34,7 +34,7 @@ Test your docker engine with the command:
 Create an empty directory that contains your [[Input Files]]: RAST-genome data base and Rast_Ids file 
 `$ mkdir mydir`  
 place inside my dir your files:  
-![mydir.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/mydir3.png)  
+![mydir.png](https://github.com/nselem/orthocore/blob/master/IMAGES/mydir3_edit.png)  
 GENOMES    (dir)  
 RAST_IDs   (tab separated file)  
 
