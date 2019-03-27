@@ -2,4 +2,3 @@
 ## [[Home]]  
 ## [[Installation]]
 ## [[Tutorial]]  
-## [[Pipeline]]  
